@@ -856,3 +856,24 @@ textarea.form-control {
 .footer-info p {
   font-size: 0.92rem;
 }
+
+/* Celular: el menú baja a una segunda fila para que la cabecera quepa en el ancho */
+@media (max-width: 640px) {
+  .header-inner {
+    flex-wrap: wrap;
+    height: auto;
+    row-gap: 1rem;
+    padding-block: 0.75rem;
+  }
+  .nav-menu {
+    order: 3;
+    width: 100%;
+  }
+  .nav-links {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .nav-link {
+    padding-inline: 0.6rem;
+  }
+}
