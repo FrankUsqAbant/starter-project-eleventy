@@ -1,4 +1,4 @@
-<!-- Foto quieta para la revista y las tarjetas del perfil: <img src="https://raw.githubusercontent.com/FrankUsqAbant/starter-project-eleventy/main/.github/assets/preview.webp"> -->
+<!-- Foto quieta para la revista y las tarjetas del perfil: <img src="https://raw.githubusercontent.com/FrankUsqAbant/starter-project-eleventy/main/docs/preview.webp"> -->
 
 <p align="center"><a href="https://frankusqabant.github.io/starter-project-eleventy/">
   <picture>
