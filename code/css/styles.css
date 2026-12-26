@@ -268,7 +268,20 @@ a:hover {
 /* Main Content Area */
 main {
   flex: 1;
-  padding: 2rem 0 4rem;
+}
+
+main.site-container {
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+}
+
+/* El logo de GitHub es negro: en el tema oscuro se invierte para que se vea */
+.github-btn img {
+  filter: invert(1);
+}
+
+[data-theme="light"] .github-btn img {
+  filter: none;
 }
 
 /* Hero Section con Imagen de Fondo Cinemática */
@@ -668,14 +681,14 @@ main {
 /* Post Detalle Layout */
 .post-layout-container {
   display: grid;
-  grid-template-columns: 1fr 280px;
+  grid-template-columns: minmax(0, 1fr) 280px;
   gap: 3rem;
   align-items: start;
 }
 
 @media (max-width: 860px) {
   .post-layout-container {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -696,6 +709,11 @@ main {
   margin: 2rem 0 1rem;
   padding-bottom: 0.5rem;
   border-bottom: 1px solid var(--border-color);
+}
+
+.post-article pre {
+  margin: 1.5rem 0;
+  overflow-x: auto;
 }
 
 .post-article p {
